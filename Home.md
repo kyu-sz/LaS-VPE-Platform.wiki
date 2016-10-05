@@ -1,1 +1,1 @@
-Welcome to the VPE-Platform wiki!
+Welcome to the LaS-VPE Platform wiki!
